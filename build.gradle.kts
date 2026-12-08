@@ -1,5 +1,5 @@
 plugins {
-    id("com.android.library") version "9.3.1" apply false
+    id("com.android.library") version "9.5.3" apply false
 }
 
 val libraryGroup = providers.gradleProperty("group").orElse("io.github.fallenleaves089")
