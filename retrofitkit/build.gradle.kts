@@ -61,7 +61,7 @@ dependencies {
     // Local unit tests
     testImplementation("junit:junit:4.13.2")
     testImplementation("com.squareup.okhttp3:mockwebserver:5.5.1")
-    testImplementation("org.mockito:mockito-core:5.10.0")
+    testImplementation("org.mockito:mockito-core:5.25.0")
 }
 
 afterEvaluate {
